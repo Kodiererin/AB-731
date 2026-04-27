@@ -1,0 +1,2178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AB-731 Practice Exam</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            background: #f4f6fb;
+            color: #1a1a2e;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            padding: 30px 0 20px;
+        }
+
+        header h1 {
+            font-size: 1.8rem;
+            color: #0078d4;
+        }
+
+        header p {
+            color: #555;
+            margin-top: 6px;
+            font-size: 0.95rem;
+        }
+
+        .domain-title {
+            background: #0078d4;
+            color: #fff;
+            padding: 12px 20px;
+            border-radius: 8px;
+            margin: 30px 0 16px;
+            font-size: 1.1rem;
+        }
+
+        .question-card {
+            background: #fff;
+            border-radius: 10px;
+            padding: 22px 24px;
+            margin-bottom: 18px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+            border-left: 4px solid #0078d4;
+        }
+
+        .question-card h3 {
+            font-size: 1rem;
+            margin-bottom: 10px;
+            color: #0078d4;
+        }
+
+        .question-card p.q-text {
+            margin-bottom: 12px;
+            font-weight: 500;
+        }
+
+        .options {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .options li {
+            padding: 6px 0 6px 8px;
+        }
+
+        .options li::before {
+            content: '';
+        }
+
+        details {
+            margin-top: 14px;
+        }
+
+        summary {
+            cursor: pointer;
+            background: #e8f0fe;
+            color: #0078d4;
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-weight: 600;
+            user-select: none;
+            display: inline-block;
+        }
+
+        summary:hover {
+            background: #d0e2fc;
+        }
+
+        .answer-box {
+            background: #f0faf0;
+            border-left: 4px solid #2e7d32;
+            padding: 12px 16px;
+            margin-top: 8px;
+            border-radius: 0 6px 6px 0;
+        }
+
+        .answer-box strong {
+            color: #2e7d32;
+        }
+
+        .answer-box .rationale {
+            color: #444;
+            font-size: 0.92rem;
+            margin-top: 4px;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #e0e0e0;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <header>
+            <h1>AB-731 Practice Exam</h1>
+            <p>Microsoft Certified: AI Transformation Leader<br>100 Questions &middot; Pass: 70% &middot; Domains:
+                Business Value (35–40%) · AI Apps &amp; Services (35–40%) · Implementation &amp; Adoption (20–25%)</p>
+        </header>
+
+        <!-- ==================== DOMAIN 1 ==================== -->
+        <div class="domain-title">Domain 1 &mdash; Business Value of Generative AI (Q1&ndash;Q15 &middot; 35&ndash;40%)
+        </div>
+
+        <div class="question-card">
+            <h3>Question 1</h3>
+            <p class="q-text">A retail company wants to reduce customer-service handle time by giving agents instant,
+                accurate answers from the product catalog and return-policy PDFs. Which approach delivers the
+                <em>fastest</em> time-to-value with the <em>lowest</em> risk of hallucination?
+            </p>
+            <ul class="options">
+                <li>A. Train a new foundation model on the catalog</li>
+                <li>B. Fine-tune GPT-4 on the catalog every night</li>
+                <li>C. Implement a RAG solution that grounds an LLM on the catalog and policies</li>
+                <li>D. Have agents copy-paste catalog text into ChatGPT</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: C</strong>
+                    <div class="rationale">RAG = grounded, current, citable — fastest, lowest hallucination risk.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 2</h3>
+            <p class="q-text">Which two are <em>direct</em> cost drivers when running a generative-AI workload? (Choose
+                2)</p>
+            <ul class="options">
+                <li>A. Number of input + output tokens</li>
+                <li>B. Number of users who have never logged in</li>
+                <li>C. Choice of model (small vs reasoning vs multimodal)</li>
+                <li>D. The color theme of the chat UI</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: A, C</strong>
+                    <div class="rationale">Tokens and model choice directly drive cost.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 3</h3>
+            <p class="q-text">A finance director asks you to estimate ROI for deploying Microsoft 365 Copilot to 500
+                analysts. Which metric is the <em>least</em> useful for that ROI case?</p>
+            <ul class="options">
+                <li>A. Average minutes saved per task × tasks per week × hourly cost</li>
+                <li>B. Reduction in error rate on quarterly reports</li>
+                <li>C. Pixel density of the user's monitor</li>
+                <li>D. Employee satisfaction (eNPS) uplift</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: C</strong>
+                    <div class="rationale">Monitor pixel density is irrelevant to ROI.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 4</h3>
+            <p class="q-text">Drag-and-drop: place the ML lifecycle phases in the correct
+                order.<br><code>Deploy · Train · Define business problem · Monitor · Collect / prepare data · Evaluate · Retrain / retire</code>
+            </p>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: Define problem → Collect/prep data → Train → Evaluate → Deploy →
+                        Monitor → Retrain/retire</strong>
+                    <div class="rationale">Standard ML lifecycle.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 5</h3>
+            <p class="q-text">Which statement about prompt engineering is TRUE?</p>
+            <ul class="options">
+                <li>A. A well-engineered prompt can dramatically change output quality without retraining the model</li>
+                <li>B. Prompts only matter for image models</li>
+                <li>C. Once a system prompt is set, no further prompting techniques help</li>
+                <li>D. Few-shot prompting requires fine-tuning</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: A</strong>
+                    <div class="rationale">Prompt engineering changes output quality without retraining.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 6</h3>
+            <p class="q-text">A marketing team wants Copilot to write blog posts in their company's voice — playful,
+                concise, second-person. The simplest <em>first</em> technique to try is:</p>
+            <ul class="options">
+                <li>A. Fine-tune a custom model</li>
+                <li>B. Add a persona / role + tone constraints in the prompt</li>
+                <li>C. Move to a larger reasoning model</li>
+                <li>D. Build a custom engine agent</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Try persona + tone constraints first — cheapest, fastest.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 7</h3>
+            <p class="q-text">Which generative-AI risk is <em>specifically</em> mitigated by Microsoft's <strong>Copilot
+                    Copyright Commitment</strong>?</p>
+            <ul class="options">
+                <li>A. Hallucination</li>
+                <li>B. Prompt injection</li>
+                <li>C. Third-party IP infringement claims arising from Copilot output</li>
+                <li>D. Data residency violations</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: C</strong>
+                    <div class="rationale">Copilot Copyright Commitment defends customers against third-party IP claims
+                        on Copilot output.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 8</h3>
+            <p class="q-text">A pharmaceutical company is worried that an LLM might output disallowed medical advice.
+                Which Azure capability is the <em>primary</em> control?</p>
+            <ul class="options">
+                <li>A. Azure DevOps</li>
+                <li>B. Azure AI Content Safety (with custom categories / blocklists)</li>
+                <li>C. Azure Monitor</li>
+                <li>D. Azure Key Vault</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Azure AI Content Safety (with custom categories / blocklists) controls
+                        disallowed content.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 9</h3>
+            <p class="q-text">Which scenario is BEST solved by <strong>traditional / discriminative ML</strong>, not
+                generative AI?</p>
+            <ul class="options">
+                <li>A. Drafting a customer apology email</li>
+                <li>B. Forecasting next-quarter demand from 5 years of sales data</li>
+                <li>C. Summarizing a 30-page contract</li>
+                <li>D. Generating product images from descriptions</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Demand forecasting from labeled history = classic supervised ML.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 10</h3>
+            <p class="q-text">Which two are characteristics of <strong>fine-tuning</strong> vs prompt-only use? (Choose
+                2)</p>
+            <ul class="options">
+                <li>A. Requires curated, labeled domain data</li>
+                <li>B. Reduces inference cost to zero</li>
+                <li>C. Adds ongoing hosting + training cost</li>
+                <li>D. Eliminates the need for responsible-AI review</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: A, C</strong>
+                    <div class="rationale">Fine-tuning needs curated data and adds training + hosting cost.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 11</h3>
+            <p class="q-text">What does "grounding" an LLM mean?</p>
+            <ul class="options">
+                <li>A. Disabling its reasoning</li>
+                <li>B. Restricting it to a single language</li>
+                <li>C. Providing authoritative, in-scope source data so answers are factual and citable</li>
+                <li>D. Running it on on-prem hardware</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: C</strong>
+                    <div class="rationale">Grounding = giving the LLM authoritative source data.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 12</h3>
+            <p class="q-text">Which Microsoft framework alignment maps the responsible-AI lifecycle to <strong>Govern →
+                    Map → Measure → Manage</strong>?</p>
+            <ul class="options">
+                <li>A. ISO 27001</li>
+                <li>B. NIST AI Risk Management Framework</li>
+                <li>C. EU GDPR</li>
+                <li>D. PCI-DSS</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">NIST AI RMF = Govern, Map, Measure, Manage.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 13</h3>
+            <p class="q-text">A bank wants to use AI to approve or deny loans automatically. Which Microsoft Responsible
+                AI principle is MOST at risk and must be addressed first?</p>
+            <ul class="options">
+                <li>A. Inclusiveness only</li>
+                <li>B. Fairness (and Accountability via human oversight)</li>
+                <li>C. Reliability only</li>
+                <li>D. Transparency only</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Loan decisions raise Fairness + Accountability (human-in-the-loop) concerns
+                        first.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 14</h3>
+            <p class="q-text">Which is the BEST definition of a "hallucination" in GenAI?</p>
+            <ul class="options">
+                <li>A. The model crashes</li>
+                <li>B. The model produces output that sounds plausible but is factually wrong or fabricated</li>
+                <li>C. The model refuses to answer</li>
+                <li>D. The model returns an empty string</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Hallucination = plausible but false output.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 15</h3>
+            <p class="q-text">Your CFO wants predictable monthly AI spend on a high-volume customer-facing chatbot built
+                on Azure OpenAI. Which billing model fits BEST?</p>
+            <ul class="options">
+                <li>A. Pay-as-you-go (Standard)</li>
+                <li>B. Provisioned Throughput Units (PTU)</li>
+                <li>C. Batch</li>
+                <li>D. Free tier</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">PTU gives predictable, reserved capacity — best for high-volume real-time.
+                    </div>
+                </div>
+            </details>
+        </div>
+
+        <!-- ==================== DOMAIN 2 ==================== -->
+        <div class="domain-title">Domain 2 &mdash; Microsoft AI Apps & Services (Q16&ndash;Q30 &middot; 35&ndash;40%)
+        </div>
+
+        <div class="question-card">
+            <h3>Question 16</h3>
+            <p class="q-text">A user has an eligible Microsoft 365 subscription but <strong>no</strong> Copilot add-on
+                license. Which experience can they still use at no extra cost?</p>
+            <ul class="options">
+                <li>A. Copilot embedded in Excel formulas</li>
+                <li>B. The Researcher agent</li>
+                <li>C. Microsoft 365 Copilot Chat (web-grounded, with Enterprise Data Protection)</li>
+                <li>D. Copilot in Outlook for drafting replies grounded on their mailbox</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: C</strong>
+                    <div class="rationale">Copilot Chat is free with eligible M365 and includes Enterprise Data
+                        Protection.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 17</h3>
+            <p class="q-text">Which two Microsoft-built agents are pinned in Microsoft 365 Copilot for licensed users?
+                (Choose 2)</p>
+            <ul class="options">
+                <li>A. Researcher</li>
+                <li>B. Analyst</li>
+                <li>C. Sales Copilot</li>
+                <li>D. Forms Wizard</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: A, B</strong>
+                    <div class="rationale">Researcher and Analyst are the two pinned, GA Microsoft-built agents.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 18</h3>
+            <p class="q-text">A business owner wants to build a <strong>low-code</strong> agent that answers HR-policy
+                questions, pulls data from SharePoint, and triggers a Power Automate flow to file tickets. Which tool is
+                the BEST fit?</p>
+            <ul class="options">
+                <li>A. Microsoft Foundry (custom engine agent)</li>
+                <li>B. Microsoft Copilot Studio (declarative agent + actions)</li>
+                <li>C. Visual Studio with the Teams Toolkit</li>
+                <li>D. Azure Machine Learning Studio</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Copilot Studio = low-code declarative agents + actions.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 19</h3>
+            <p class="q-text">Which Microsoft component grounds Microsoft 365 Copilot on a user's work data while
+                respecting <strong>ACLs and sensitivity labels</strong>?</p>
+            <ul class="options">
+                <li>A. Microsoft Graph + the semantic index</li>
+                <li>B. Azure Storage account</li>
+                <li>C. OneDrive recycle bin</li>
+                <li>D. Microsoft Defender for Endpoint</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: A</strong>
+                    <div class="rationale">Microsoft Graph + semantic index grounds Copilot on work data with ACLs.
+                    </div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 20</h3>
+            <p class="q-text">A retailer wants Copilot to reason over data stored in <strong>ServiceNow</strong> and
+                <strong>Confluence</strong>. Which feature should they implement?
+            </p>
+            <ul class="options">
+                <li>A. SharePoint syntex labels</li>
+                <li>B. Microsoft Graph connectors</li>
+                <li>C. Power BI dataflows</li>
+                <li>D. Azure Data Factory pipelines</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Microsoft Graph connectors bring third-party data into the semantic index.
+                    </div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 21</h3>
+            <p class="q-text">Match the Microsoft AI app to its primary purpose:</p>
+            <ul class="options">
+                <li>1. Microsoft 365 Copilot</li>
+                <li>2. Microsoft Copilot Studio</li>
+                <li>3. Microsoft Foundry</li>
+                <li>4. Microsoft Copilot Chat (free)</li>
+            </ul>
+            <p style="margin-top:8px;font-size:0.9rem;color:#555;">Choices: A. Build & evaluate fully custom GenAI apps
+                (pro-code) · B. Embedded productivity AI in Office apps · C. Low-code agent builder · D. Web-grounded
+                chat with EDP, free with M365</p>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: 1-B, 2-C, 3-A, 4-D</strong>
+                    <div class="rationale">M365 Copilot = embedded productivity AI; Studio = low-code agents; Foundry =
+                        pro-code; Copilot Chat = free web-grounded.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 22</h3>
+            <p class="q-text">A developer needs to build a customer-facing iOS app that uses a
+                <strong>fine-tuned</strong> open-source model and a <strong>vector index</strong> of product manuals.
+                Which Microsoft offering fits?
+            </p>
+            <ul class="options">
+                <li>A. Microsoft 365 Copilot add-on</li>
+                <li>B. Microsoft Foundry (Models catalog + Azure AI Search + Agent Service)</li>
+                <li>C. Copilot Chat</li>
+                <li>D. Power Apps canvas app only</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Foundry covers model choice, fine-tuning, vector search, agents — full custom
+                        build.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 23</h3>
+            <p class="q-text">Which Foundry tool is the RAG retrieval backbone — providing hybrid (vector + lexical)
+                search?</p>
+            <ul class="options">
+                <li>A. Azure Document Intelligence</li>
+                <li>B. Azure AI Search</li>
+                <li>C. Azure Translator</li>
+                <li>D. Azure Cosmos DB</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Azure AI Search provides hybrid vector + lexical retrieval.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 24</h3>
+            <p class="q-text">Which two statements about the <strong>Foundry Models catalog</strong> are TRUE? (Choose
+                2)</p>
+            <ul class="options">
+                <li>A. It contains only Microsoft-built models</li>
+                <li>B. It includes models sold directly by Azure (with first-party SLA) and models from
+                    partners/community</li>
+                <li>C. Models can be filtered by capability, deployment option, license, and benchmark</li>
+                <li>D. All models are free of charge</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B, C</strong>
+                    <div class="rationale">Catalog spans Azure-direct + partner/community models; rich filters.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 25</h3>
+            <p class="q-text">When would you choose a <strong>Phi</strong> small language model over GPT-4-class?</p>
+            <ul class="options">
+                <li>A. You need maximum reasoning depth on a multi-step research task</li>
+                <li>B. You need low cost, low latency, edge / on-device inference for a focused task</li>
+                <li>C. You need multimodal image generation</li>
+                <li>D. You need to extract tables from PDFs</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Phi SLMs fit low-cost, low-latency, edge/on-device focused tasks.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 26</h3>
+            <p class="q-text">Which Copilot <strong>API</strong> lets your custom application securely retrieve
+                Microsoft 365 content while honoring user permissions?</p>
+            <ul class="options">
+                <li>A. Microsoft Graph Sites API</li>
+                <li>B. Copilot Retrieval API</li>
+                <li>C. Defender API</li>
+                <li>D. Power Automate REST API</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Copilot Retrieval API securely retrieves M365 content honoring ACLs.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 27</h3>
+            <p class="q-text">A team wants an autonomous agent that monitors a shared mailbox and, when a vendor invoice
+                arrives, extracts the data and posts it to Dynamics 365. The BEST build pattern is:</p>
+            <ul class="options">
+                <li>A. A user-invoked declarative agent in Copilot Chat</li>
+                <li>B. An autonomous agent in Copilot Studio with a mail-arrival trigger + Document Intelligence + D365
+                    action</li>
+                <li>C. An Excel macro</li>
+                <li>D. A static Power BI report</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Autonomous agent in Copilot Studio with event trigger + Document Intelligence
+                        + D365 action.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 28</h3>
+            <p class="q-text">Which statement about <strong>Microsoft 365 Copilot Tuning</strong> is TRUE?</p>
+            <ul class="options">
+                <li>A. It requires moving tenant data to a public dataset</li>
+                <li>B. It is a low-code way to fine-tune a Copilot agent inside the M365 trust boundary using tenant
+                    data</li>
+                <li>C. It is only available on Linux</li>
+                <li>D. It replaces the need for the Copilot add-on license</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">M365 Copilot Tuning = low-code fine-tuning inside the M365 trust boundary.
+                    </div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 29</h3>
+            <p class="q-text">A team needs an answer-bot grounded on a single SharePoint policy library, with no custom
+                orchestration. The MOST appropriate Build/Buy/Extend choice is:</p>
+            <ul class="options">
+                <li>A. Buy (prebuilt agent) or Extend (declarative agent in Copilot Studio pointing at the library)</li>
+                <li>B. Build — custom engine agent in Microsoft Foundry</li>
+                <li>C. Train a new foundation model</li>
+                <li>D. Migrate the library to Azure SQL first</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: A</strong>
+                    <div class="rationale">Buy or Extend (declarative agent) — no need to build from scratch.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 30</h3>
+            <p class="q-text">Which Azure AI service is BEST for converting recorded customer-support calls into
+                searchable transcripts in 40 languages?</p>
+            <ul class="options">
+                <li>A. Azure Vision</li>
+                <li>B. Azure Document Intelligence</li>
+                <li>C. Azure Speech (Speech-to-Text + Translator)</li>
+                <li>D. Azure OpenAI embeddings only</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: C</strong>
+                    <div class="rationale">Azure Speech (STT + Translator) for multilingual transcription.</div>
+                </div>
+            </details>
+        </div>
+
+        <!-- ==================== DOMAIN 3 ==================== -->
+        <div class="domain-title">Domain 3 &mdash; Implementation & Adoption Strategy (Q31&ndash;Q40 &middot;
+            20&ndash;25%)</div>
+
+        <div class="question-card">
+            <h3>Question 31</h3>
+            <p class="q-text">The SIX Microsoft Responsible AI principles are:</p>
+            <ul class="options">
+                <li>A. Speed, Scale, Security, Simplicity, Savings, Service</li>
+                <li>B. Fairness, Reliability & Safety, Privacy & Security, Inclusiveness, Transparency, Accountability
+                </li>
+                <li>C. Compliance, Cost, Capacity, Coverage, Change, Communication</li>
+                <li>D. Accuracy, Availability, Auditability, Adaptability, Affordability, Agility</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">FRPITA — Fairness, Reliability & Safety, Privacy & Security, Inclusiveness,
+                        Transparency, Accountability.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 32</h3>
+            <p class="q-text">Your CIO is worried that rolling out Copilot will surface oversharing in SharePoint. Which
+                two tools address this BEST? (Choose 2)</p>
+            <ul class="options">
+                <li>A. SharePoint Advanced Management (SAM)</li>
+                <li>B. Microsoft Purview (sensitivity labels, DLP, DSPM for AI)</li>
+                <li>C. Disabling Microsoft Graph</li>
+                <li>D. Switching the tenant to GCC High</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: A, B</strong>
+                    <div class="rationale">SharePoint Advanced Management + Purview (labels, DLP, DSPM for AI).</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 33</h3>
+            <p class="q-text">Which role is MOST responsible for coaching peers, gathering early feedback, and
+                showcasing wins during a Copilot rollout?</p>
+            <ul class="options">
+                <li>A. Tenant administrator</li>
+                <li>B. AI champion</li>
+                <li>C. License procurement officer</li>
+                <li>D. Network engineer</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">AI champions coach peers and gather feedback.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 34</h3>
+            <p class="q-text">A department of 50 occasional users needs Copilot for ad-hoc web-grounded chat plus a few
+                SharePoint agents. Daily heavy use in Office apps is NOT required. Which licensing strategy is MOST
+                cost-effective?</p>
+            <ul class="options">
+                <li>A. Buy 50 Microsoft 365 Copilot add-on licenses</li>
+                <li>B. Use Microsoft 365 Copilot Chat (free with M365) + Pay-as-you-go agents via Copilot Credits</li>
+                <li>C. Buy Copilot Studio standalone licenses for everyone</li>
+                <li>D. Buy Azure OpenAI PTUs</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Copilot Chat (free) + PAYG agents via Copilot Credits is most cost-effective
+                        for occasional users.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 35</h3>
+            <p class="q-text">Which barrier to adoption is BEST mitigated by an <strong>AI champions program + on-demand
+                    prompt library</strong>?</p>
+            <ul class="options">
+                <li>A. Lack of skills / prompt fluency</li>
+                <li>B. Data oversharing</li>
+                <li>C. Networking latency</li>
+                <li>D. License procurement delays</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: A</strong>
+                    <div class="rationale">Champions + prompt library address skill / prompt-fluency gaps.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 36</h3>
+            <p class="q-text">Which statement about an <strong>AI Council</strong> is TRUE?</p>
+            <ul class="options">
+                <li>A. It is a purely technical group of developers</li>
+                <li>B. It is a cross-functional steering body (business, IT, security, legal, HR, RAI lead) that sets
+                    vision, prioritizes use cases, and approves high-risk projects</li>
+                <li>C. It owns hardware procurement</li>
+                <li>D. It replaces the CISO role</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">AI Council = cross-functional steering, vision, prioritization, high-risk
+                        approvals.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 37</h3>
+            <p class="q-text">Which two are appropriate KPIs for measuring Copilot adoption success? (Choose 2)</p>
+            <ul class="options">
+                <li>A. Active-user rate (DAU / MAU) of Copilot features</li>
+                <li>B. Average minutes saved per task self-reported by users (validated with sampling)</li>
+                <li>C. Number of CPU cores in the data center</li>
+                <li>D. Number of unread emails company-wide</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: A, B</strong>
+                    <div class="rationale">Active-user rate and validated time-saved are meaningful adoption KPIs.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 38</h3>
+            <p class="q-text">A regulated insurer wants to deploy Copilot but must export and review user-Copilot
+                interactions for a regulator. Which capability supports this?</p>
+            <ul class="options">
+                <li>A. Copilot Interaction Export API</li>
+                <li>B. Excel data refresh</li>
+                <li>C. Power BI subscription email</li>
+                <li>D. Outlook auto-archive</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: A</strong>
+                    <div class="rationale">Copilot Interaction Export API exports interactions for compliance / archive.
+                    </div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 39</h3>
+            <p class="q-text">Place these adoption-program activities in a sensible
+                sequence:<br><code>Define use cases & KPIs · Pilot with champions · Establish AI Council & governance · Measure & iterate · Scale to all employees · Train & enable broadly</code>
+            </p>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: Establish AI Council & governance → Define use cases & KPIs →
+                        Pilot with champions → Train & enable broadly → Scale to all employees → Measure &
+                        iterate</strong>
+                    <div class="rationale">Governance first, then plan, pilot, enable, scale, measure.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 40</h3>
+            <p class="q-text">Which framework should an AI Transformation Leader review for <em>external</em> AI
+                compliance obligations in the European Union?</p>
+            <ul class="options">
+                <li>A. EU AI Act</li>
+                <li>B. PCI-DSS</li>
+                <li>C. HIPAA</li>
+                <li>D. SOC 1 only</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: A</strong>
+                    <div class="rationale">EU AI Act is the EU's external AI compliance framework.</div>
+                </div>
+            </details>
+        </div>
+
+        <!-- ==================== ADDITIONAL QUESTIONS ==================== -->
+        <div class="domain-title" style="background:#5c2d91;">Bonus Section &mdash; Advanced Scenario Questions
+            (Q41&ndash;Q70 &middot; Exam-Level Difficulty)</div>
+
+        <!-- ===== DOMAIN 1 ADVANCED ===== -->
+        <div class="domain-title" style="background:#16697a;">Domain 1 Advanced &mdash; Business Value of Generative AI
+        </div>
+
+        <div class="question-card">
+            <h3>Question 41</h3>
+            <p class="q-text">Scenario: A global law firm wants its attorneys to quickly locate relevant precedent
+                across 200,000 case files stored in SharePoint. The solution must cite sources, respect document-level
+                permissions, and work inside their existing Microsoft 365 environment. The firm has <strong>no developer
+                    staff</strong>. Which approach is MOST appropriate?</p>
+            <ul class="options">
+                <li>A. Fine-tune GPT-4 on all 200,000 case files and deploy via Azure OpenAI</li>
+                <li>B. Build a custom-engine agent on Microsoft Foundry with Azure AI Search</li>
+                <li>C. Create a declarative agent in Copilot Studio grounded on the SharePoint library</li>
+                <li>D. Export all files to a public blob storage and use a third-party LLM</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: C</strong>
+                    <div class="rationale">No developer staff = low-code. Copilot Studio declarative agent grounded on
+                        SharePoint respects ACLs via Microsoft Graph, provides citations, and requires no coding.
+                        Fine-tuning is overkill; Foundry requires pro-code; public blob violates security.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 42</h3>
+            <p class="q-text">A healthcare startup is evaluating whether to use <strong>grounding (RAG)</strong> or
+                <strong>fine-tuning</strong> for their patient-FAQ chatbot. The FAQ content changes weekly as new
+                treatment protocols are published. Which two factors make RAG the BETTER first choice? (Choose 2)
+            </p>
+            <ul class="options">
+                <li>A. RAG uses the most current data at inference time without retraining</li>
+                <li>B. RAG permanently changes the model's weights to reflect new content</li>
+                <li>C. RAG supports citations and source attribution, increasing trust</li>
+                <li>D. RAG eliminates the need for any data governance</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: A, C</strong>
+                    <div class="rationale">RAG retrieves fresh data at query time (no retraining needed for weekly
+                        changes) and supports source citations. Fine-tuning bakes knowledge into weights — stale within
+                        a week. RAG does NOT eliminate data governance.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 43</h3>
+            <p class="q-text">A prompt engineer uses the following structure: <em>"You are a senior tax analyst. Using
+                    only the attached IRS guidelines (source), summarize the top 3 deductions for small businesses in a
+                    numbered list under 200 words."</em> Which components of Microsoft's prompt framework (GCSE) are
+                present? (Choose all that apply)</p>
+            <ul class="options">
+                <li>A. Goal</li>
+                <li>B. Context</li>
+                <li>C. Source</li>
+                <li>D. Expectations</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: A, B, C, D (all four)</strong>
+                    <div class="rationale">Goal = "summarize top 3 deductions"; Context/Role = "senior tax analyst";
+                        Source = "attached IRS guidelines"; Expectations = "numbered list under 200 words". All four
+                        GCSE elements are present.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 44</h3>
+            <p class="q-text">Your CTO asks: "Why can't we just fine-tune the model instead of building a RAG pipeline?"
+                Which response is MOST accurate?</p>
+            <ul class="options">
+                <li>A. Fine-tuning is always cheaper and faster than RAG</li>
+                <li>B. Fine-tuning bakes knowledge into model weights — it's great for tone/style, but not for
+                    frequently changing factual data; RAG retrieves current data at query time and supports citations
+                </li>
+                <li>C. RAG and fine-tuning are interchangeable; choose either one</li>
+                <li>D. Fine-tuning eliminates hallucinations entirely</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Fine-tuning adapts behavior/style but goes stale with changing data. RAG
+                        retrieves fresh, authoritative content at inference. They solve different problems — RAG is the
+                        first lever for factual accuracy; fine-tuning is for behavioral adaptation.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 45</h3>
+            <p class="q-text">A company's AI chatbot occasionally generates sexually explicit content in response to
+                adversarial prompts. Which two Azure capabilities should be configured FIRST? (Choose 2)</p>
+            <ul class="options">
+                <li>A. Azure AI Content Safety with severity filters for sexual content</li>
+                <li>B. Azure Key Vault for secret rotation</li>
+                <li>C. Azure AI Content Safety prompt-injection / jailbreak detection</li>
+                <li>D. Azure Monitor CPU alerts</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: A, C</strong>
+                    <div class="rationale">Content Safety filters block the harmful output category (sexual) while
+                        jailbreak/prompt-injection detection stops the adversarial input technique. Key Vault and CPU
+                        monitoring are unrelated to content safety.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 46</h3>
+            <p class="q-text">An enterprise runs a GenAI workload with spiky, unpredictable traffic patterns — some days
+                500 requests, others 50,000. The workload is latency-sensitive (customer-facing chat). Which Azure AI
+                billing combination is MOST cost-effective?</p>
+            <ul class="options">
+                <li>A. Provisioned Throughput Units (PTU) only</li>
+                <li>B. Pay-as-you-go (Standard) only</li>
+                <li>C. Batch deployment only</li>
+                <li>D. A combination of PTU for baseline load + PAYG for burst overflow</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: D</strong>
+                    <div class="rationale">PTU provides predictable capacity for the baseline; PAYG handles
+                        unpredictable spikes elastically. PTU-only wastes money on quiet days; PAYG-only risks
+                        throttling at peak; Batch isn't suitable for latency-sensitive workloads.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 47</h3>
+            <p class="q-text">A data science team wants to build a churn-prediction model using 3 years of CRM data with
+                labeled outcomes (churned / retained). Which type of AI is MOST appropriate?</p>
+            <ul class="options">
+                <li>A. Generative AI (LLM) to draft churn reports</li>
+                <li>B. Traditional supervised machine learning (classification model)</li>
+                <li>C. A diffusion model for image generation</li>
+                <li>D. Reinforcement learning from human feedback (RLHF)</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Labeled historical data + binary outcome (churn/retain) = classic supervised
+                        ML classification. GenAI is for content generation, not tabular prediction.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 48</h3>
+            <p class="q-text">Which statement about the <strong>Copilot Copyright Commitment</strong> is FALSE?</p>
+            <ul class="options">
+                <li>A. It protects customers from third-party IP infringement claims related to Copilot output</li>
+                <li>B. It requires customers to use the built-in guardrails and content filters</li>
+                <li>C. It guarantees that Copilot output will never resemble any copyrighted material</li>
+                <li>D. It is part of Microsoft's broader customer IP indemnification commitment</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: C</strong>
+                    <div class="rationale">The commitment provides legal defense/indemnification — it does NOT guarantee
+                        output will never resemble copyrighted material. It protects against claims, not the occurrence
+                        itself.</div>
+                </div>
+            </details>
+        </div>
+
+        <!-- ===== DOMAIN 2 ADVANCED ===== -->
+        <div class="domain-title" style="background:#16697a;">Domain 2 Advanced &mdash; Microsoft AI Apps & Services
+        </div>
+
+        <div class="question-card">
+            <h3>Question 49</h3>
+            <p class="q-text">Scenario: A sales VP wants each account executive to get a weekly AI-generated briefing
+                that synthesizes the latest emails, Teams chats, CRM notes, and web news about their top 5 accounts —
+                delivered as a structured report. Which Copilot feature is the BEST fit?</p>
+            <ul class="options">
+                <li>A. Copilot in Excel for data analysis</li>
+                <li>B. The Researcher agent (with connected agents for CRM + web)</li>
+                <li>C. Copilot in PowerPoint for slide creation</li>
+                <li>D. The Analyst agent for Python-based charting</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Researcher performs multi-step research across web + work data + up to 10
+                        connected agents and produces structured reports. Analyst is for file-based data analysis.
+                        Copilot in Excel/PPT doesn't synthesize across channels.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 50</h3>
+            <p class="q-text">A financial analyst uploads a CSV with 50,000 rows of transaction data and asks Copilot to
+                find anomalies, generate pivot charts, and test a hypothesis about seasonal spending patterns. Which
+                feature handles this?</p>
+            <ul class="options">
+                <li>A. Copilot in Word for summarization</li>
+                <li>B. The Analyst agent (runs Python in a sandbox)</li>
+                <li>C. The Researcher agent</li>
+                <li>D. Microsoft Graph connectors</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Analyst agent handles file-based data analysis (Excel/CSV), runs Python in a
+                        sandbox, produces charts and tests hypotheses. Researcher is for multi-step research, not data
+                        crunching.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 51</h3>
+            <p class="q-text">A company needs Copilot to draft contract clauses in Word using language and precedent
+                from their legal document library on SharePoint. The solution must respect document permissions. Which
+                two components make this possible? (Choose 2)</p>
+            <ul class="options">
+                <li>A. Microsoft Graph + semantic index for grounding on work data</li>
+                <li>B. Azure Cosmos DB for document storage</li>
+                <li>C. Microsoft 365 Copilot add-on license for embedded Word experience</li>
+                <li>D. Azure DevOps for CI/CD pipelines</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: A, C</strong>
+                    <div class="rationale">Graph + semantic index grounds Copilot on SharePoint data while respecting
+                        ACLs. The Copilot add-on license enables the embedded experience in Word. Cosmos DB and DevOps
+                        are irrelevant here.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 52</h3>
+            <p class="q-text">A company uses Jira for project management, Confluence for documentation, and ServiceNow
+                for IT tickets. They want Microsoft 365 Copilot to reason across ALL of these plus SharePoint. Which is
+                the correct implementation approach?</p>
+            <ul class="options">
+                <li>A. Migrate all data to SharePoint manually</li>
+                <li>B. Deploy Microsoft Graph connectors for Jira, Confluence, and ServiceNow to ingest external data
+                    into the semantic index</li>
+                <li>C. Build separate chatbots for each system in Microsoft Foundry</li>
+                <li>D. Use Azure Data Factory to create a data warehouse and connect Power BI</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Microsoft Graph connectors bring external data into the M365 semantic index,
+                        allowing Copilot to reason over it alongside SharePoint data — all within the existing trust
+                        boundary. Migration is impractical; separate chatbots fragment the experience.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 53</h3>
+            <p class="q-text">Which statement about <strong>Enterprise Data Protection (EDP)</strong> in Microsoft 365
+                Copilot is TRUE?</p>
+            <ul class="options">
+                <li>A. User prompts and responses ARE used to train Microsoft's foundation models</li>
+                <li>B. EDP ensures that prompts and responses are NOT used to train foundation models, stay within the
+                    commercial tenant boundary, and are encrypted</li>
+                <li>C. EDP is only available in the Copilot add-on, not Copilot Chat</li>
+                <li>D. EDP replaces the need for Microsoft Purview sensitivity labels</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">EDP guarantees data stays in the commercial boundary, is not used for
+                        training, and is encrypted. EDP applies to both Copilot Chat and the add-on. It complements, not
+                        replaces, Purview.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 54</h3>
+            <p class="q-text">Scenario: A developer is building a multilingual customer-support app that must: (1)
+                transcribe voice calls in real-time, (2) extract key entities from transcripts, (3) search a product
+                knowledge base, and (4) generate a response grounded on product docs. Match each step to the correct
+                Azure AI service.</p>
+            <p style="margin-top:8px;font-size:0.9rem;color:#555;">Steps: 1. Transcribe · 2. Extract entities · 3.
+                Search KB · 4. Generate response<br>Services: A. Azure Speech · B. Azure Language · C. Azure AI Search ·
+                D. Azure OpenAI</p>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: 1-A, 2-B, 3-C, 4-D</strong>
+                    <div class="rationale">Azure Speech for STT → Azure Language for NER → Azure AI Search for hybrid
+                        retrieval → Azure OpenAI for grounded generation. This is a classic RAG pipeline with
+                        preprocessing.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 55</h3>
+            <p class="q-text">Which Copilot Studio feature enables an agent to <strong>run autonomously without user
+                    invocation</strong> — for example, processing incoming emails on a schedule?</p>
+            <ul class="options">
+                <li>A. Topics with manual trigger only</li>
+                <li>B. Autonomous agents with event-based triggers (e.g., mail arrival, schedule)</li>
+                <li>C. Power BI embedded visuals</li>
+                <li>D. Azure Logic Apps only</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Copilot Studio supports autonomous agents triggered by events (email arrival,
+                        schedule, Dataverse record change) — they act without user invocation.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 56</h3>
+            <p class="q-text">A company wants to deploy an open-source Llama model on Azure with full control over the
+                compute and networking. Which Foundry deployment option should they use?</p>
+            <ul class="options">
+                <li>A. Pay-as-you-go (Standard) serverless endpoint</li>
+                <li>B. Managed compute (deploy on Azure VMs)</li>
+                <li>C. Batch deployment</li>
+                <li>D. Provisioned Throughput Units (PTU)</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Managed compute lets you host open-source models on Azure VMs with full
+                        control over compute, networking, and scaling. PTU is for Azure OpenAI models; PAYG serverless
+                        doesn't give VM-level control.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 57</h3>
+            <p class="q-text">Which two are valid differences between a <strong>declarative agent</strong> and a
+                <strong>custom engine agent</strong> in the Copilot extensibility framework? (Choose 2)
+            </p>
+            <ul class="options">
+                <li>A. Declarative agents use instructions + knowledge + actions with no custom code; custom engine
+                    agents are developer-built with full LLM/orchestration control</li>
+                <li>B. Declarative agents can only run on Linux servers</li>
+                <li>C. Custom engine agents are built via Teams Toolkit and can use any LLM</li>
+                <li>D. Declarative agents require Azure Machine Learning Studio</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: A, C</strong>
+                    <div class="rationale">Declarative = no-code/low-code (instructions + knowledge + actions in Copilot
+                        Studio). Custom engine = developer-built via Teams Toolkit with full control over the LLM and
+                        orchestration. Neither requires Linux or Azure ML Studio.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 58</h3>
+            <p class="q-text">A large hospital system processes 10,000 insurance claim forms daily. Each form is a
+                scanned PDF with tables, checkboxes, and handwriting. Which Azure AI service should be used to extract
+                structured data from these forms?</p>
+            <ul class="options">
+                <li>A. Azure AI Search</li>
+                <li>B. Azure Document Intelligence</li>
+                <li>C. Azure Speech</li>
+                <li>D. Azure Translator</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Azure Document Intelligence specializes in extracting structured data from
+                        forms, invoices, receipts, and documents — including tables, checkboxes, and handwriting from
+                        scanned PDFs.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 59</h3>
+            <p class="q-text">Scenario: A manufacturing company wants Copilot in Teams to summarize the last 2 weeks of
+                quality-control discussions from a channel. A team member complains they can see summaries referencing
+                messages they shouldn't have access to. What is the MOST likely cause?</p>
+            <ul class="options">
+                <li>A. Copilot is hallucinating the messages</li>
+                <li>B. The user was added to the Teams channel and technically has read access to all messages in it —
+                    Copilot respects ACLs correctly</li>
+                <li>C. Copilot ignores Teams permissions entirely</li>
+                <li>D. The user's Entra ID token has expired</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Copilot respects existing ACLs. If a user is a member of a Teams channel,
+                        they have access to all messages in it. The issue is oversharing at the Teams/SharePoint level,
+                        not a Copilot bug. This is the "oversharing" scenario the exam loves to test.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 60</h3>
+            <p class="q-text">Which two Copilot APIs would a compliance team use to (1) audit what employees asked
+                Copilot and (2) build a custom app that retrieves M365 content with ACL enforcement? (Choose 2)</p>
+            <ul class="options">
+                <li>A. Copilot Interaction Export API — for auditing Copilot conversations</li>
+                <li>B. Copilot Retrieval API — for securely retrieving M365 content in a custom app</li>
+                <li>C. Microsoft Graph Subscriptions API — for webhook notifications</li>
+                <li>D. Power BI REST API — for refreshing datasets</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: A, B</strong>
+                    <div class="rationale">Interaction Export API = compliance archive of Copilot conversations.
+                        Retrieval API = securely fetch M365 content honoring ACLs/sensitivity labels for custom apps.
+                        These are the two key Copilot APIs for compliance and extensibility.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 61</h3>
+            <p class="q-text">A Copilot Studio maker creates a declarative agent with 1,400 connectors available. The
+                agent needs to file an IT ticket in ServiceNow when a user asks for help. Which Copilot Studio component
+                handles this?</p>
+            <ul class="options">
+                <li>A. Knowledge source</li>
+                <li>B. Action (connected via a Power Platform connector to ServiceNow)</li>
+                <li>C. Topic with no external integration</li>
+                <li>D. Copilot Analytics dashboard</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Actions in Copilot Studio execute tasks via connectors (Power Platform has
+                        1,400+). The action calls the ServiceNow connector to file the ticket. Knowledge sources provide
+                        information; topics define conversation flows.</div>
+                </div>
+            </details>
+        </div>
+
+        <!-- ===== DOMAIN 3 ADVANCED ===== -->
+        <div class="domain-title" style="background:#16697a;">Domain 3 Advanced &mdash; Implementation & Adoption
+            Strategy</div>
+
+        <div class="question-card">
+            <h3>Question 62</h3>
+            <p class="q-text">Scenario: A multinational bank is preparing to deploy Copilot. The CISO raises three
+                concerns: (1) employees may see documents they shouldn't, (2) sensitive data could leak into AI prompts,
+                and (3) there's no way to review what employees are asking Copilot. Match each concern to the PRIMARY
+                mitigation.</p>
+            <p style="margin-top:8px;font-size:0.9rem;color:#555;">Concerns: 1. Oversharing · 2. Data leakage in prompts
+                · 3. Audit trail<br>Mitigations: A. SharePoint Advanced Management + Restricted SharePoint Search · B.
+                Microsoft Purview (sensitivity labels + DLP + DSPM for AI) · C. Copilot Interaction Export API</p>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: 1-A, 2-B, 3-C</strong>
+                    <div class="rationale">SAM/RSS restricts what Copilot can access (oversharing). Purview
+                        labels/DLP/DSPM protect sensitive data in prompts. Interaction Export API provides the audit
+                        trail for compliance review.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 63</h3>
+            <p class="q-text">Within Microsoft's Responsible AI governance structure, which body provides
+                <strong>cross-company advisory research</strong> on AI ethics, while the <strong>Office of Responsible
+                    AI (ORA)</strong> sets policy and rules?
+            </p>
+            <ul class="options">
+                <li>A. The Microsoft Board of Directors</li>
+                <li>B. The Aether Committee</li>
+                <li>C. The Azure engineering team</li>
+                <li>D. The Copilot product team</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Aether Committee = advisory/research body on AI ethics. ORA = sets
+                        policy/rules. RAI Council = executive oversight. Board = ultimate governance. The governance
+                        chain is: Board → RAI Council → ORA → Aether → Engineering.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 64</h3>
+            <p class="q-text">A company completed a Copilot pilot with 100 champions. Measured results: 35% time saved
+                on email drafting, 20% fewer report errors, high eNPS. The AI Council wants to scale. Which is the
+                CORRECT next step in the adoption sequence?</p>
+            <ul class="options">
+                <li>A. Immediately buy licenses for all 10,000 employees</li>
+                <li>B. Train and enable broadly across targeted departments, then scale to all employees while
+                    continuing to measure and iterate</li>
+                <li>C. Disband the AI Council since the pilot succeeded</li>
+                <li>D. Switch from Copilot to a custom-built LLM</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">After a successful pilot with champions, the adoption sequence is: Train &
+                        enable broadly → Scale to all employees → Measure & iterate. Jumping straight to 10K licenses
+                        without enablement leads to low adoption. The AI Council persists throughout.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 65</h3>
+            <p class="q-text">An organization discovers that employees are using unauthorized third-party AI tools
+                (shadow AI) for work tasks. Which two controls BEST address this? (Choose 2)</p>
+            <ul class="options">
+                <li>A. Copilot Control System with agent governance and blocked-app policies</li>
+                <li>B. Increasing the number of conference rooms</li>
+                <li>C. Microsoft Defender for Cloud Apps to discover and block unsanctioned AI apps</li>
+                <li>D. Reducing the IT help desk staff</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: A, C</strong>
+                    <div class="rationale">Copilot Control System governs approved agents/tools; Defender for Cloud Apps
+                        discovers and blocks shadow AI. Together they provide policy + enforcement against unauthorized
+                        tool usage.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 66</h3>
+            <p class="q-text">Microsoft's <strong>Responsible AI Standard v2</strong> is organized into how many domains
+                and goals?</p>
+            <ul class="options">
+                <li>A. 3 domains and 7 goals</li>
+                <li>B. 6 domains and 14 goals</li>
+                <li>C. 10 domains and 20 goals</li>
+                <li>D. 4 domains and 4 goals (Govern, Map, Measure, Manage)</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">RAI Standard v2 = 6 domains + 14 goals. Don't confuse with the 4-stage NIST
+                        lifecycle (Govern, Map, Measure, Manage) — that's the RAI lifecycle framework, not the standard
+                        itself.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 67</h3>
+            <p class="q-text">Scenario: A company has 200 power users who use Copilot daily in Office apps, 500
+                occasional users who only need web chat, and a customer-facing SharePoint agent. Which licensing mix is
+                MOST appropriate?</p>
+            <ul class="options">
+                <li>A. 700 Microsoft 365 Copilot add-on licenses</li>
+                <li>B. 200 Copilot add-on licenses + Copilot Chat (free) for the 500 occasional users + PAYG Copilot
+                    Credits for the SharePoint agent</li>
+                <li>C. 700 Copilot Studio standalone licenses</li>
+                <li>D. 200 Azure OpenAI PTU instances + 500 Copilot Chat licenses</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Power users = Copilot add-on (embedded Office experience). Occasional users =
+                        Copilot Chat (free with M365). SharePoint agent = PAYG via Copilot Credits. This matches usage
+                        patterns to the right license tier and minimizes cost.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 68</h3>
+            <p class="q-text">Which Responsible AI principle is MOST directly addressed when a company publishes a
+                <strong>Transparency Note</strong> documenting an AI system's capabilities, limitations, and intended
+                uses?
+            </p>
+            <ul class="options">
+                <li>A. Fairness</li>
+                <li>B. Inclusiveness</li>
+                <li>C. Transparency</li>
+                <li>D. Reliability & Safety</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: C</strong>
+                    <div class="rationale">Transparency Notes are the primary artifact for the Transparency principle —
+                        they disclose what the system can/cannot do, known limitations, and intended use scenarios.
+                    </div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 69</h3>
+            <p class="q-text">Scenario: A government agency wants to use AI for processing citizen benefit applications.
+                The EU AI Act would classify this use case as:</p>
+            <ul class="options">
+                <li>A. Minimal risk — no specific obligations</li>
+                <li>B. Limited risk — transparency obligations only</li>
+                <li>C. High risk — requires conformity assessment, risk management, human oversight, and documentation
+                </li>
+                <li>D. Unacceptable risk — banned entirely</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: C</strong>
+                    <div class="rationale">AI systems used in public services that affect citizens' access to benefits
+                        are classified as high-risk under the EU AI Act. They require conformity assessments, risk
+                        management systems, human oversight, technical documentation, and logging.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 70</h3>
+            <p class="q-text">Scenario: An AI Council reviews a proposed AI system that will autonomously approve/deny
+                employee expense reports above $5,000. Which two Responsible AI actions are MOST critical before
+                deployment? (Choose 2)</p>
+            <ul class="options">
+                <li>A. Ensure human-in-the-loop review for high-value decisions (Accountability)</li>
+                <li>B. Skip testing because the model is pretrained by Microsoft</li>
+                <li>C. Conduct a Fairness assessment to verify the system doesn't discriminate by department, role, or
+                    demographics</li>
+                <li>D. Remove all audit logs to reduce storage costs</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: A, C</strong>
+                    <div class="rationale">Financial decisions require human oversight (Accountability) and bias testing
+                        (Fairness). Autonomous approval of $5K+ expenses without human review and fairness validation
+                        violates multiple RAI principles. Audit logs must be retained, and testing is always required.
+                    </div>
+                </div>
+            </details>
+        </div>
+
+        <!-- ==================== QUESTIONS 71-100 ==================== -->
+        <div class="domain-title" style="background:#b5651d;">Exam Simulation &mdash; Case-Study & Scenario Questions
+            (Q71&ndash;Q100)</div>
+
+        <!-- ===== CASE STUDY 1 ===== -->
+        <div class="question-card" style="border-left-color:#b5651d;">
+            <h3 style="color:#b5651d;">Case Study — Contoso Financial Services</h3>
+            <p class="q-text" style="font-weight:400;">Contoso Financial Services (CFS) has 8,000 employees across 12
+                countries. They currently use Microsoft 365 E5. The CIO wants to roll out AI across the company in three
+                phases. CFS has strict regulatory obligations under the EU AI Act and GDPR. Their data is spread across
+                SharePoint, an on-premises file server, Salesforce CRM, and a legacy SQL-based knowledge base. IT staff
+                includes 4 developers and 15 business analysts who know Power Platform.</p>
+            <p class="q-text" style="font-weight:400;font-style:italic;">Questions 71–76 refer to this case study.</p>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 71</h3>
+            <p class="q-text">CFS wants Copilot to answer compliance questions using content from SharePoint,
+                Salesforce, and their SQL knowledge base. Which combination delivers the broadest coverage within the
+                M365 Copilot ecosystem?</p>
+            <ul class="options">
+                <li>A. Microsoft Graph (for SharePoint) + Microsoft Graph connectors (for Salesforce and SQL KB) to
+                    bring all data into the semantic index</li>
+                <li>B. Export all data to Azure Blob Storage and build a custom app</li>
+                <li>C. Use Copilot Chat with manual copy-paste from each system</li>
+                <li>D. Deploy three separate chatbots — one per data source</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: A</strong>
+                    <div class="rationale">Microsoft Graph natively covers SharePoint. Graph connectors bring Salesforce
+                        and the SQL KB into the semantic index — giving Copilot a unified view across all three.
+                        Separate chatbots fragment the experience; blob export loses ACLs; copy-paste doesn't scale.
+                    </div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 72</h3>
+            <p class="q-text">CFS has 15 business analysts familiar with Power Platform but only 4 developers. The
+                compliance team needs an agent that answers HR-policy questions and escalates to a human via a Teams
+                message. Which build approach fits?</p>
+            <ul class="options">
+                <li>A. Custom engine agent built in Visual Studio by the 4 developers</li>
+                <li>B. Declarative agent in Microsoft Copilot Studio (low-code) built by business analysts</li>
+                <li>C. Train a new foundation model from scratch</li>
+                <li>D. Purchase a third-party chatbot with no Microsoft integration</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">15 Power Platform-skilled analysts + low-code requirement = Copilot Studio.
+                        The declarative agent can use SharePoint as a knowledge source and a Power Automate action to
+                        escalate via Teams. No developer bottleneck needed.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 73</h3>
+            <p class="q-text">CFS's EU regulator requires that all employee interactions with AI assistants be retained
+                for 7 years and available for audit. Which capability fulfills this?</p>
+            <ul class="options">
+                <li>A. Microsoft Purview eDiscovery + Copilot Interaction Export API</li>
+                <li>B. Outlook auto-archive with a 7-year retention policy</li>
+                <li>C. SharePoint recycle bin</li>
+                <li>D. Azure Monitor diagnostic logs only</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: A</strong>
+                    <div class="rationale">Copilot Interaction Export API exports all Copilot conversations. Combined
+                        with Purview eDiscovery and retention policies, CFS can retain and search interactions for 7+
+                        years to satisfy the regulator.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 74</h3>
+            <p class="q-text">CFS discovers that junior analysts can see executive compensation documents through
+                Copilot because the SharePoint site permissions are too broad. Which three controls should IT implement?
+                (Choose 3)</p>
+            <ul class="options">
+                <li>A. SharePoint Advanced Management (SAM) to audit and restrict site access</li>
+                <li>B. Restricted SharePoint Search to limit what Copilot can surface</li>
+                <li>C. Microsoft Purview sensitivity labels on executive compensation documents</li>
+                <li>D. Disable Copilot for the entire organization</li>
+                <li>E. Remove all SharePoint sites</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: A, B, C</strong>
+                    <div class="rationale">SAM audits and fixes over-permissive sites. RSS restricts Copilot's scope.
+                        Purview sensitivity labels enforce DLP rules on the documents themselves. Disabling Copilot or
+                        removing sites are not proportional responses — the exam favors layered defense.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 75</h3>
+            <p class="q-text">CFS wants to classify their planned AI use cases under the EU AI Act. An AI system that
+                automatically screens loan applications and assigns credit scores would be classified as:</p>
+            <ul class="options">
+                <li>A. Minimal risk</li>
+                <li>B. Limited risk</li>
+                <li>C. High risk</li>
+                <li>D. Unacceptable risk — banned</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: C</strong>
+                    <div class="rationale">Credit scoring / creditworthiness assessment is explicitly listed as
+                        high-risk in the EU AI Act Annex III. It requires conformity assessment, human oversight, risk
+                        management, technical documentation, and bias testing before deployment.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 76</h3>
+            <p class="q-text">CFS's phased rollout plan is: Phase 1 = 200 power users, Phase 2 = 2,000 knowledge
+                workers, Phase 3 = remaining 5,800 employees (mostly occasional users). Which licensing strategy is MOST
+                cost-effective across all phases?</p>
+            <ul class="options">
+                <li>A. 8,000 Copilot add-on licenses from Day 1</li>
+                <li>B. Phase 1: 200 Copilot add-on licenses · Phase 2: add 2,000 add-on licenses · Phase 3: Copilot Chat
+                    (free) for 5,800 occasional users + PAYG Copilot Credits for agents</li>
+                <li>C. Copilot Chat for all 8,000 with no add-on licenses</li>
+                <li>D. 8,000 Copilot Studio standalone licenses</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Power users and knowledge workers who use Copilot daily in Office apps need
+                        the add-on. Occasional users get Copilot Chat (free with M365) plus PAYG agents. This matches
+                        license cost to actual usage patterns across all three phases.</div>
+                </div>
+            </details>
+        </div>
+
+        <!-- ===== STANDALONE ADVANCED ===== -->
+        <div class="domain-title" style="background:#16697a;">Scenario Questions &mdash; Mixed Domains</div>
+
+        <div class="question-card">
+            <h3>Question 77</h3>
+            <p class="q-text">A user asks Copilot in Teams to "summarize what was discussed about Project Alpha in the
+                last 30 days." Copilot returns summaries from multiple channels. The user is surprised to see messages
+                from a private channel they were recently added to. What explains this behavior?</p>
+            <ul class="options">
+                <li>A. Copilot is ignoring Teams permissions</li>
+                <li>B. Copilot respects Teams ACLs — once a user is a member of a channel (even private), they can
+                    access its history; this is an oversharing issue at the Teams admin level, not a Copilot bug</li>
+                <li>C. Copilot is hallucinating channel messages</li>
+                <li>D. Teams channels have no access controls</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Copilot honors existing ACLs. If a user has read access to a channel, Copilot
+                        can surface its content. The root cause is over-permissive membership — an admin/governance
+                        issue. The exam tests understanding that Copilot amplifies existing permission problems.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 78</h3>
+            <p class="q-text">Which prompt-engineering technique is MOST effective when you want the model to show its
+                reasoning process before arriving at a final answer?</p>
+            <ul class="options">
+                <li>A. Zero-shot prompting</li>
+                <li>B. Few-shot prompting with examples</li>
+                <li>C. Chain-of-thought prompting ("think step by step")</li>
+                <li>D. Reducing the prompt to a single word</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: C</strong>
+                    <div class="rationale">Chain-of-thought prompting explicitly asks the model to reason step-by-step
+                        before answering. This improves accuracy on complex problems and makes the reasoning
+                        transparent.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 79</h3>
+            <p class="q-text">A company wants to use Copilot in PowerPoint to create a quarterly-review deck from a Word
+                document and two Excel files. What is the MAXIMUM number of files PowerPoint Copilot can reference when
+                creating a presentation?</p>
+            <ul class="options">
+                <li>A. 1</li>
+                <li>B. 3</li>
+                <li>C. 5</li>
+                <li>D. Unlimited</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: C</strong>
+                    <div class="rationale">PowerPoint Copilot can reference up to 5 files when creating a presentation.
+                        This is a specific number the exam may test.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 80</h3>
+            <p class="q-text">Copilot in Outlook offers a unique feature that analyzes draft emails and provides
+                suggestions to improve clarity, tone, and sentiment. What is this feature called?</p>
+            <ul class="options">
+                <li>A. Smart Compose</li>
+                <li>B. Coaching tips</li>
+                <li>C. Grammar check</li>
+                <li>D. AutoCorrect</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Copilot in Outlook provides "coaching tips" — feedback on clarity, tone, and
+                        sentiment of drafted emails before sending.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 81</h3>
+            <p class="q-text">A token in LLM pricing is approximately:</p>
+            <ul class="options">
+                <li>A. 1 character / 1 word</li>
+                <li>B. ~4 characters / ~0.75 words</li>
+                <li>C. 1 sentence</li>
+                <li>D. 1 paragraph</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">One token ≈ 4 characters or ~0.75 words. This directly affects cost
+                        calculations since billing is based on input + output tokens.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 82</h3>
+            <p class="q-text">Scenario: A global logistics company runs a customer chatbot on Azure OpenAI. During Black
+                Friday, traffic spikes 20x above normal for 48 hours, then drops back. They currently use PTU. What
+                should they add to handle the spike cost-effectively?</p>
+            <ul class="options">
+                <li>A. Buy 20x more PTU capacity permanently</li>
+                <li>B. Add PAYG (Standard) overflow on top of their existing PTU baseline</li>
+                <li>C. Switch entirely to Batch deployment</li>
+                <li>D. Shut down the chatbot during Black Friday</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">PTU handles the predictable baseline; PAYG absorbs the temporary 20x spike
+                        elastically. Buying 20x PTU wastes money the other 363 days. Batch is for latency-tolerant
+                        workloads, not real-time chat.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 83</h3>
+            <p class="q-text">Which two URLs can users access Microsoft 365 Copilot Chat (the free, web-grounded
+                experience)? (Choose 2)</p>
+            <ul class="options">
+                <li>A. https://m365copilot.com</li>
+                <li>B. https://m365.cloud.microsoft/chat</li>
+                <li>C. https://portal.azure.com</li>
+                <li>D. https://admin.microsoft.com</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: A, B</strong>
+                    <div class="rationale">Copilot Chat is accessible at m365copilot.com and m365.cloud.microsoft/chat
+                        (plus Teams and Outlook). The Azure portal and admin center are unrelated.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 84</h3>
+            <p class="q-text">Scenario: An HR manager uses Copilot in Word to draft a termination letter. The letter
+                includes a fabricated company policy that doesn't exist. This is an example of:</p>
+            <ul class="options">
+                <li>A. Prompt injection</li>
+                <li>B. Hallucination — the model generated plausible but fabricated content</li>
+                <li>C. Data residency violation</li>
+                <li>D. A copyright infringement</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Generating a plausible-sounding policy that doesn't actually exist is a
+                        textbook hallucination. The mitigation is grounding — ensuring the model references actual HR
+                        policy documents via RAG.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 85</h3>
+            <p class="q-text">Copilot Studio uses which platform's governance model for environments, DLP policies, and
+                security roles?</p>
+            <ul class="options">
+                <li>A. Azure DevOps</li>
+                <li>B. Power Platform</li>
+                <li>C. GitHub</li>
+                <li>D. Intune</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Copilot Studio is built on the Power Platform stack and inherits its
+                        governance model — environments, DLP policies, security roles, and connectors.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 86</h3>
+            <p class="q-text">A company's AI Council is evaluating two identical business problems. Solution A uses a
+                prebuilt agent from the Copilot agent store. Solution B requires a custom-engine agent on Microsoft
+                Foundry. Following Microsoft's Build/Buy/Extend framework, which should they choose FIRST?</p>
+            <ul class="options">
+                <li>A. Solution B — custom-built is always better</li>
+                <li>B. Solution A — always start with Buy (prebuilt) before Extend or Build</li>
+                <li>C. Neither — wait for a better solution</li>
+                <li>D. Both simultaneously</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">The Build/Buy/Extend framework always starts at Buy (rightmost/simplest). If
+                        a prebuilt agent solves the problem, use it. Only Extend or Build when needed. The exam favors
+                        the lighter option.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 87</h3>
+            <p class="q-text">Which Responsible AI principle is MOST at risk when an AI-powered hiring tool consistently
+                scores candidates from certain universities higher, regardless of their actual qualifications?</p>
+            <ul class="options">
+                <li>A. Transparency</li>
+                <li>B. Fairness</li>
+                <li>C. Privacy & Security</li>
+                <li>D. Inclusiveness</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Systematically favoring candidates from certain universities regardless of
+                        qualifications is biased — a Fairness violation. The system treats groups inequitably based on
+                        institutional affiliation rather than merit.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 88</h3>
+            <p class="q-text">A security team discovers that users are crafting prompts designed to make Copilot ignore
+                its system instructions and reveal internal configuration. This attack is called:</p>
+            <ul class="options">
+                <li>A. SQL injection</li>
+                <li>B. Prompt injection / jailbreak</li>
+                <li>C. Cross-site scripting (XSS)</li>
+                <li>D. Denial of service (DoS)</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Crafting prompts to bypass system instructions or extract internal configs is
+                        prompt injection / jailbreak — a security risk unique to LLM applications. Azure AI Content
+                        Safety includes jailbreak detection to mitigate this.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 89</h3>
+            <p class="q-text">Which two identity and access controls does Microsoft recommend applying to Copilot and
+                Azure AI deployments? (Choose 2)</p>
+            <ul class="options">
+                <li>A. Microsoft Entra ID for authentication and conditional access</li>
+                <li>B. Shared username/password for all users</li>
+                <li>C. Multi-factor authentication (MFA) enforced via conditional access policies</li>
+                <li>D. Anonymous access to all AI endpoints</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: A, C</strong>
+                    <div class="rationale">Entra ID provides identity management, and conditional access with MFA
+                        enforces strong authentication. Shared passwords and anonymous access violate security best
+                        practices.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 90</h3>
+            <p class="q-text">Which Microsoft tool allows an admin to continuously assess and monitor data security
+                risks specifically introduced by generative AI usage across the organization?</p>
+            <ul class="options">
+                <li>A. Microsoft Purview DSPM for AI (Data Security Posture Management for AI)</li>
+                <li>B. Azure Cost Management</li>
+                <li>C. Power BI</li>
+                <li>D. Microsoft To Do</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: A</strong>
+                    <div class="rationale">Purview DSPM for AI is purpose-built to discover, assess, and monitor data
+                        security risks from generative AI interactions — including sensitive data in prompts and
+                        oversharing patterns.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 91</h3>
+            <p class="q-text">Scenario: A manufacturing company wants to use AI for two tasks: (1) predict equipment
+                failures from IoT sensor data and (2) generate maintenance work-order summaries for technicians. Which
+                AI approach fits each task?</p>
+            <ul class="options">
+                <li>A. GenAI for both tasks</li>
+                <li>B. Traditional supervised ML for predictive maintenance + Generative AI for work-order summaries
+                </li>
+                <li>C. Traditional ML for both tasks</li>
+                <li>D. No AI needed — use manual spreadsheets</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Predicting failures from labeled sensor data = classic supervised ML
+                        (classification/regression). Generating human-readable work-order summaries = generative AI. The
+                        exam frequently tests distinguishing when to use traditional ML vs GenAI.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 92</h3>
+            <p class="q-text">Which Foundry capability helps a team evaluate their RAG application for
+                <strong>groundedness</strong> (are answers based on retrieved documents?) and <strong>relevance</strong>
+                (are retrieved documents pertinent to the query)?</p>
+            <ul class="options">
+                <li>A. Azure DevOps test plans</li>
+                <li>B. Foundry Evaluation tools with built-in evaluators (groundedness, relevance, safety)</li>
+                <li>C. Power BI dashboards</li>
+                <li>D. Microsoft Forms surveys</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Foundry includes built-in evaluation tools with metrics like groundedness,
+                        relevance, coherence, and safety. These evaluators systematically test RAG quality before
+                        deployment.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 93</h3>
+            <p class="q-text">A Copilot-licensed user asks Copilot in Teams to "recap my meeting from Tuesday." Which
+                two components work together to generate this summary? (Choose 2)</p>
+            <ul class="options">
+                <li>A. The meeting transcript stored via Microsoft Graph</li>
+                <li>B. Azure Blob Storage raw audio files</li>
+                <li>C. The LLM that processes the transcript and generates a structured summary</li>
+                <li>D. Azure Data Factory pipeline</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: A, C</strong>
+                    <div class="rationale">Teams records the transcript, which is accessible via Microsoft Graph. The
+                        LLM processes it to generate a summary. This is RAG in action — grounding the model on the
+                        meeting transcript.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 94</h3>
+            <p class="q-text">An organization wants predictable annual AI spending and the ability to allocate budgets
+                to specific departments. Which Copilot purchasing model supports this?</p>
+            <ul class="options">
+                <li>A. Pay-as-you-go only</li>
+                <li>B. Copilot Credit Pre-Purchase (annual prepaid pool of CCCUs) with department-level Copilot Credit
+                    policies</li>
+                <li>C. Free Copilot Chat only</li>
+                <li>D. Individual employee credit cards</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Copilot Credit Pre-Purchase provides an annual prepaid pool (CCCUs) that can
+                        be allocated to departments via Copilot Credit policies — predictable spend with granular budget
+                        control.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 95</h3>
+            <p class="q-text">Which statement about the Researcher and Analyst agents is TRUE?</p>
+            <ul class="options">
+                <li>A. They are third-party agents governed by agent store settings</li>
+                <li>B. They are core Copilot features (Microsoft-built, GA, pinned) and are NOT governed by Copilot
+                    agent settings</li>
+                <li>C. They require Copilot Studio standalone licenses</li>
+                <li>D. They only work in the Copilot mobile app</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Researcher and Analyst are Microsoft-built, generally available, and pinned
+                        in Copilot. They are core features — not governed by agent store/agent settings. This is a
+                        common exam trap.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 96</h3>
+            <p class="q-text">An executive wants to know the difference between "Copilot Chat (Basic)" and "M365 Copilot
+                (Basic)." Which explanation is CORRECT?</p>
+            <ul class="options">
+                <li>A. They are the same thing</li>
+                <li>B. Copilot Chat (Basic) = no add-on, no embedded Copilot in apps. M365 Copilot (Basic) = no add-on
+                    but still gets standard Copilot access in Word, Excel, PowerPoint, OneNote</li>
+                <li>C. M365 Copilot (Basic) is the premium tier</li>
+                <li>D. Copilot Chat (Basic) requires an Azure subscription</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">M365 Copilot (Basic) = no add-on but gets standard Copilot in
+                        Word/Excel/PPT/OneNote. Copilot Chat (Basic) = no add-on and no embedded app experience. M365
+                        Copilot (Premium) = full add-on license with priority access. These three tiers are easy to
+                        confuse.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 97</h3>
+            <p class="q-text">An AI implementation team wants to ensure their training data for a custom model is
+                <strong>representative</strong>. What does "representative" mean in this context?</p>
+            <ul class="options">
+                <li>A. The data only includes examples from the majority user group</li>
+                <li>B. The data reflects the diversity of real-world scenarios, populations, and edge cases the model
+                    will encounter — reducing bias and improving generalization</li>
+                <li>C. The data is large regardless of quality</li>
+                <li>D. The data is synthetic and generated by another AI</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: B</strong>
+                    <div class="rationale">Representative data includes diverse examples across demographics, scenarios,
+                        and edge cases. This reduces bias, improves fairness, and ensures the model generalizes well.
+                        Data from only the majority group creates biased outputs.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 98</h3>
+            <p class="q-text">Which two components of Microsoft's layered AI defense work BEFORE the prompt reaches the
+                LLM? (Choose 2)</p>
+            <ul class="options">
+                <li>A. Guardlist and Dynamic Blocklist to filter prohibited terms/patterns</li>
+                <li>B. Prompt-injection / jailbreak detection via Azure AI Content Safety</li>
+                <li>C. Post-response groundedness check</li>
+                <li>D. Model fine-tuning at inference time</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: A, B</strong>
+                    <div class="rationale">Before the prompt reaches the LLM: Guardlist/Blocklist filters prohibited
+                        terms, and Content Safety detects jailbreak/injection attempts. Post-response checks happen
+                        AFTER the LLM generates output. Fine-tuning doesn't happen at inference time.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 99</h3>
+            <p class="q-text">Scenario: A nonprofit organization with a small budget wants to deploy a focused language
+                model for classifying donor inquiries on mobile devices in areas with limited connectivity. Which model
+                family is BEST suited?</p>
+            <ul class="options">
+                <li>A. GPT-4o multimodal</li>
+                <li>B. o-series deep reasoning models</li>
+                <li>C. Phi small language models (SLM) — low cost, edge/on-device capable</li>
+                <li>D. Azure Vision image analysis</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: C</strong>
+                    <div class="rationale">Small budget + mobile device + limited connectivity = edge/on-device
+                        inference. Phi SLMs are designed for exactly this: low cost, low latency, small footprint.
+                        GPT-4o and o-series are cloud-heavy and expensive; Vision is for image tasks.</div>
+                </div>
+            </details>
+        </div>
+
+        <div class="question-card">
+            <h3>Question 100</h3>
+            <p class="q-text">An AI Transformation Leader is presenting to the board. The board asks: "How do we know
+                Microsoft isn't using our employees' Copilot conversations to train its AI models?" Which THREE facts
+                should the leader cite? (Choose 3)</p>
+            <ul class="options">
+                <li>A. Enterprise Data Protection guarantees prompts/responses are NOT used to train foundation models
+                </li>
+                <li>B. Data stays within the commercial Microsoft 365 tenant boundary</li>
+                <li>C. All Copilot data is encrypted in transit and at rest</li>
+                <li>D. Microsoft publishes all tenant data on its website for transparency</li>
+                <li>E. Copilot uses only consumer-grade data protection</li>
+            </ul>
+            <details>
+                <summary>Show Answer</summary>
+                <div class="answer-box"><strong>Answer: A, B, C</strong>
+                    <div class="rationale">EDP ensures no training on customer data + tenant boundary isolation +
+                        encryption. Microsoft does NOT publish tenant data (D is false), and Copilot uses
+                        enterprise-grade protection, not consumer-grade (E is false). These three assurances are the
+                        core trust story for the board.</div>
+                </div>
+            </details>
+        </div>
+
+        <div style="text-align:center; padding: 40px 0 20px; color: #888; font-size: 0.9rem;">
+            &mdash; End of Exam &mdash;<br>100 Questions Total &middot; Pass mark: 70%
+        </div>
+        <div style="text-align:center; padding: 0 0 40px; color: #aaa; font-size: 0.8rem;">
+            Covers all 3 domains: Business Value of GenAI (35–40%) · Microsoft AI Apps &amp; Services (35–40%) ·
+            Implementation &amp; Adoption Strategy (20–25%)
+        </div>
+
+    </div>
+</body>
+
+</html>
